@@ -1,6 +1,6 @@
 # ISM2411 Capstone — Retail Store Sales Analysis
 
-VIDEO LINK GOES HERE
+[![Capstone video](https://img.youtube.com/vi/l7nGbtp6UtE/0.jpg)](https://www.youtube.com/watch?v=l7nGbtp6UtE)
 
 ## How to run it
 1. Install the packages: `pip install pandas matplotlib seaborn`
